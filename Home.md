@@ -1,3 +1,5 @@
+# 2.0 Proposed
+
 * Pluggable template engine
     * OKD to Groovy templates
     * Centralized Helm template support
