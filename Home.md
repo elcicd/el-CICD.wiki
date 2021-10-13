@@ -8,7 +8,7 @@
 * Federated deployment approach
     * Follow example from image repo per env
     * prod regions must match clusters now, too
-* Blue/Green deployments
+* Support Blue/Green and Canary deployments
     * Use Istio?
 * Integration testing per non-prod env support
 * elcicd.sh to kubectl plugin
