@@ -9,10 +9,11 @@
     * Follow example from image repo per env
     * prod regions must match clusters now, too
 * Blue/Green deployments
-    * Use Istio
+    * Use Istio?
 * Integration testing per non-prod env support
 * elcicd.sh to kubectl plugin
 * move all oc refs to kubectl
 * .openshift folder to .elcicd
    * warn users .openshift folder is deprecated
+* auto-generate dev and tutorial environment
 
