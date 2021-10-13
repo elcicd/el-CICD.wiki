@@ -12,7 +12,7 @@
     * Use Istio
 * Integration testing per non-prod env support
 * elcicd.sh to kubectl plugin
-    * move all oc refs to kubectl
+* move all oc refs to kubectl
 * .openshift folder to .elcicd
-   * warn users .openshift folder is depracated
+   * warn users .openshift folder is deprecated
 
