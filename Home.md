@@ -17,4 +17,8 @@
 * .openshift folder to .elcicd
     * warn users .openshift folder is deprecated
 * auto-generate dev and tutorial environment [95% DONE]
+* Remove s2i image builds
+    * Replace with direct, non-root podman calls (unshare)
+* Add hook for image scans in image builds before pushing
+* Add hook at end of deployment for integration testing
 
