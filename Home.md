@@ -11,9 +11,10 @@
 * Support Blue/Green and Canary deployments
     * Use Istio?
 * Integration testing per non-prod env support
-* elcicd.sh to kubectl plugin
+* elcicd.sh to kubectl plugin [DONE]
 * move all oc refs to kubectl
+    * set oc or kubectl as binary in conf files
 * .openshift folder to .elcicd
-   * warn users .openshift folder is deprecated
-* auto-generate dev and tutorial environment
+    * warn users .openshift folder is deprecated
+* auto-generate dev and tutorial environment [95% DONE]
 
