@@ -1,24 +1,30 @@
 # 2.0 Proposed
 
-* Pluggable template engine
-    * OKD to Groovy templates
+* Convert OKD templates to Helm
     * Centralized Helm template support
+    * Project deployments via centralized Helm chart(?)
+    * Project deployments via generated Helm chart(?)
+    * Support Blue/Green and Canary deployments
 * OKD BuildConfigs to CasC and Jobs DSL
-    * CRD with cron seed job?
 * Federated deployment approach
     * Follow example from image repo per env
     * prod regions must match clusters now, too
-* Support Blue/Green and Canary deployments
-    * Use Istio?
-* Integration testing per non-prod env support
 * elcicd.sh to kubectl plugin [DONE]
-* move all oc refs to kubectl
+* Move all oc refs to kubectl
     * set oc or kubectl as binary in conf files
 * .openshift folder to .elcicd
     * warn users .openshift folder is deprecated
-* auto-generate dev and tutorial environment [95% DONE]
+* Auto-generate dev and tutorial environment [DONE]
 * Remove s2i image builds
-    * Replace with direct, non-root podman calls (unshare)
-* Add hook for image scans in image builds before pushing
-* Add hook at end of deployment for integration/smoke testing
+    * Replace with direct, non-root podman calls for microservice builds [DONE]
+    * Replace scripts with podman image builds (not-root not important here)
+    * Replace default images 
+         * Alpine/Jenkinsci images (definitely smaller)?
+         * CentOS/Fedora?
+* Add hook for image scans in image builds before pushing [DONE]
+* Add configuration for acceptance, integration, and smoke (AIS) testing
+    * Use same label strategy for agent determination
+    * Agents run in project namespace (not CICD Automation Server namespace)
+    * Enable optional auto-promotion on tests successfully completing
+
 
