@@ -22,6 +22,9 @@
          * Alpine/Jenkinsci images (definitely smaller)?
          * CentOS/Fedora?
 * Add hook for image scans in image builds before pushing [DONE]
+* Add hook for confirmation scan/validation
+    * Before tagging release candidates
+    * Before deploying production releases
 * Add configuration for acceptance, integration, and smoke (AIS) testing
     * Use same label strategy for agent determination
     * Agents run in project namespace (not CICD Automation Server namespace)
