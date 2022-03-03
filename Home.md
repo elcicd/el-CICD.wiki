@@ -25,6 +25,7 @@
 * Add hook for confirmation scan/validation
     * Before tagging release candidates
     * Before deploying production releases
+    * Call it quality/approval gate hook?
 * Add configuration for acceptance, integration, and smoke (AIS) testing
     * Use same label strategy for agent determination
     * Agents run in project namespace (not CICD Automation Server namespace)
