@@ -30,5 +30,8 @@
     * Use same label strategy for agent determination
     * Agents run in project namespace (not CICD Automation Server namespace)
     * Enable optional auto-promotion on tests successfully completing
+* Optional centralized Dockerfiles
+   * Repo custom Dockerfiles optionally turned off
+
 
 
